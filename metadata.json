@@ -1,0 +1,5 @@
+{
+  "name": "Zanvexis Registro de Ponto Online",
+  "description": "An intuitive, offline-first web application for employees to mark attendance (clock in/out) and export reports. All data is stored locally in your browser.",
+  "requestFramePermissions": []
+}
